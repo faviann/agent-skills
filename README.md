@@ -39,6 +39,12 @@ this repository as a submodule source.
   against the same guidance with a fresh reviewer and one verifier.
   `scripts/change.py` names the change as a git command and refuses to guess a
   base branch. Only the user invokes it.
+- [`fav-mode`](skills/fav-mode/SKILL.md) — makes agents question each design
+  choice the way faviann would before bringing it to them: six checks, and two
+  postures, Foundation and Shipping, asked once per session. It also has agents
+  explain in plain words with side-by-side examples, one question at a time.
+  Only the user invokes it; faviann's `~/.agents/AGENTS.md` points agents at it
+  on design choices.
 
 ## Tests
 
