@@ -46,6 +46,13 @@ this repository as a submodule source.
   Only the user invokes it; faviann's `~/.agents/AGENTS.md` points agents at it
   on design choices.
 
+- [`coordinator`](skills/coordinator/SKILL.md) — runs a session as faviann's
+  long-lived main thread above a poteto-mode orchestrator: it briefs the
+  orchestrator, relays its questions per fav-mode, gates what lands, and starts a
+  merge agent that lands PRs on the user's yes. `scripts/watch-store.sh` wakes
+  it when the orchestrator writes a question or catch-up. Only the user invokes
+  it.
+
 ## Tests
 
 ```bash
@@ -53,4 +60,5 @@ bash skills/publish-artifact/scripts/test-publish.sh
 bash skills/herdr-playbook/scripts/test-herdr-playbook.sh
 python3 skills/tailscale-policy/scripts/test_tspolicy.py
 bash skills/kraken-review/scripts/test-change.sh "$(mktemp -d)"
+bash skills/coordinator/scripts/test-watch-store.sh
 ```
