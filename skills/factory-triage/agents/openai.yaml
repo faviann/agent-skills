@@ -1,0 +1,5 @@
+interface:
+  display_name: "Factory triage"
+  short_description: "Triage issues into briefs the factory builds"
+policy:
+  allow_implicit_invocation: false

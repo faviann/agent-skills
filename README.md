@@ -24,6 +24,11 @@ this repository as a submodule source.
   3S over Tailscale, including from hosts whose tailscaled runs in userspace
   networking mode, and records the headset's quirks. `scripts/quest-connect.sh`
   diagnoses each failure and names the fix a person must make.
+- [`factory-triage`](skills/factory-triage/SKILL.md) — the triage skill from
+  `mattpocock/skills` (pinned 2026-10-02), with one change: an agent brief starts
+  with the hidden marker `<!-- factory:agent-brief v1 -->`, which is how the
+  factory in `faviann/pod-runner` tells a brief it may build from any other
+  comment.
 - [`tailscale-policy`](skills/tailscale-policy/SKILL.md) — edits the work
   tailnet's policy file through the Tailscale API. `scripts/tspolicy.py` pulls
   the live policy, validates edits and runs their tests, and pushes only when
