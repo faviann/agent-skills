@@ -48,8 +48,8 @@ this repository as a submodule source.
   choice the way faviann would before bringing it to them: six checks, and two
   postures, Foundation and Shipping, asked once per session. It also has agents
   explain in plain words with side-by-side examples, one question at a time.
-  Only the user invokes it; faviann's `~/.agents/AGENTS.md` points agents at it
-  on design choices.
+  An agent loads it by itself when faviann is in the conversation and is about to
+  decide or be told something, and not as a subagent or in an unattended run.
 
 - [`coordinator`](skills/coordinator/SKILL.md) — runs a session as faviann's
   long-lived main thread above a poteto-mode orchestrator: it briefs the
