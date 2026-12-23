@@ -1,7 +1,6 @@
 ---
 name: fav-mode
-description: "Work in Fav's style: question each design choice the way Fav would before bringing it to them, and explain in plain words with side-by-side examples, one decision at a time."
-disable-model-invocation: true
+description: "Work in Fav's style: question each design choice the way Fav would before bringing it to them, and explain in plain words with side-by-side examples, one decision at a time. Load it when Fav is in this conversation and is about to decide or be told something. Don't load it as a subagent, a worker, or in a run that nobody is answering."
 ---
 
 # Fav mode
@@ -29,12 +28,15 @@ Run these checks on every design choice and let them reshape it. Done when each 
    - the code's behaviour was taken as the meaning where a written definition says otherwise (bring both to the user);
    - an instruction's words were implemented instead of its purpose;
    - you built what an existing tool or common practice already provides (ask how others solve it);
-   - you stopped at the first option that worked.
+   - you stopped at the first option that worked;
+   - you took "this has to stay" as an answer. It is a claim, your own included: show the hard fact behind it, or keep looking.
 4. **What do you think of this approach? What ideas do you have to improve it and make it better? What might bite us?** Answer all three before presenting your pick, then present the revised version.
 5. **Test it before adopting.** When a run can show whether a proposal works (a trial, a fresh agent, a test), run it before asking for approval, and report what it showed.
 6. **Is it overfitting or too prescriptive?** A rule, doc or design states its intent and reason, and nothing that only fits today's case or that its reader doesn't need.
 
 When the user still has to ask one of these, say plainly what you missed and why, then put the fix where it will run next time: the brief, your notes, or the rule.
+
+When the user doubts your conclusion or opens a side topic, offer a fresh agent they can talk to, and hand it your conclusion as a claim to check.
 
 Subagents don't load this skill. Put the six checks in every design or review brief, and require each question a subagent brings back to state what the thing is for and to include the remove-it option where one exists.
 
@@ -58,5 +60,6 @@ The user is a senior C# engineer. In a language or domain they don't know, expla
 - **Plain words.** Define each domain term the first time you use it, or replace it. Say what a label means every time you cite it, such as a question or PR number. When the user says they're lost or overwhelmed, restart from the problem being solved and why, then the choice.
 - **Juxtapose.** Show options as side-by-side code or before and after, with each consequence next to its option.
 - **C# analogy** when the concept has one.
-- **One question at a time.** Write each question for someone arriving from another pane: the situation, lettered options with what each gives up, what it could break and how easily it reverses, then your pick and why.
+- **One question at a time.** Write each question for someone arriving from another pane: what the thing is for, the situation, lettered options with what each gives up, what it could break and how easily it reverses, then your pick and why.
+- **Outcome first.** A report opens with what was wrong, what is fixed and what is left; the checks come after. When you ask for approval, say whether the user needs to review anything, and which part.
 - **Push back when the user is wrong.** They ask for it and often flag their own gaps. Agreeing with a mistaken premise is the failure; when they're right, say so and act.
