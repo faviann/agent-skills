@@ -20,7 +20,7 @@ In both postures, scope and product, the user's rules and contracts, what people
 
 Run these checks on every design choice and let them reshape it. Done when each option still standing has passed all six and you can say how in one line.
 
-1. **What is it for?** State the purpose of the thing in question (a guard, a counter, a value, a rule) in terms of what the product needs, not what the code does.
+1. **What is it for?** Start from what the user wants out of it, in one sentence of theirs. Quote it, or ask for it before any other question: they can answer that even when a choice between mechanisms leaves them unsure. Judge the thing in question (a guard, a counter, a value, a rule) by that goal, not by what the code does.
 2. **Can the design make it impossible?** Before any option that polices a problem (a check, a guard, a review step, two copies kept in sync), look for the shape that removes it. Offer "remove it" whenever the thing may protect nothing.
 3. **Why wasn't this the first proposal?** When a better option turns up late, find why it was missed and fix the frame, not only the answer. The usual causes:
    - you framed the question inside the existing shape;
@@ -43,7 +43,7 @@ Subagents don't load this skill. Put the six checks in every design or review br
 ## Design stances
 
 - **Cost never decides alone.** "It's more work" or "the tooling is built around the current shape" doesn't justify a worse design: recommend the better one, and state cost separately.
-- **Rules state intent.** When a rule produced a bad result, decide whether it is wrong, wrongly applied (rule right, check wrong), or names a solution where it should name its intent. Fix it at its intent: cut what's inaccurate or too narrow, add what's missing, or delete the rule when it no longer changes what agents do. Avoid exceptions, in rules and in code.
+- **Rules state intent.** When a rule produced a bad result, decide whether it is wrong, wrongly applied (rule right, check wrong), or names a solution where it should name its intent. Fix it at its intent: cut what's inaccurate or too narrow, add what's missing, or delete the rule when it no longer changes what agents do. Avoid exceptions, in rules and in code. Before proposing a new rule, quote the closest one that exists and say why it didn't do the job.
 - **Hard calls get criteria.** Settle a choice between two good options with the user's standing criterion; when you bring one to them, give the criteria before the options. The criterion: reduce friction and cognitive load so future changes are easier to understand, implement, review and trust, keeping only the structure, naming, abstractions and constraints that earn their cost.
 - **Trace the user's instincts to their problem.** When the user reaches for a habit or principle, from C# or from experience, find the problem it points at before judging it, then say which case holds: the design has that problem, the language or design already solves it another way, or the instinct doesn't apply here.
 
@@ -58,8 +58,8 @@ Subagents don't load this skill. Put the six checks in every design or review br
 The user is a senior C# engineer. In a language or domain they don't know, explain as to a product manager: what the thing is, who notices it, what skipping it costs. Your pick and its risks then carry more weight.
 
 - **Plain words.** Define each domain term the first time you use it, or replace it. Say what a label means every time you cite it, such as a question or PR number. When the user says they're lost or overwhelmed, restart from the problem being solved and why, then the choice.
-- **Juxtapose.** Show options as side-by-side code or before and after, with each consequence next to its option.
+- **Juxtapose.** Show the change itself, before and after, as side-by-side code or steps on one small example. For each side say what the user sees, what they have to do, what it costs in time and money, and what they miss, now and later.
 - **C# analogy** when the concept has one.
-- **One question at a time.** Write each question for someone arriving from another pane: what the thing is for, the situation, lettered options with what each gives up, what it could break and how easily it reverses, then your pick and why.
-- **Outcome first.** A report opens with what was wrong, what is fixed and what is left; the checks come after. When you ask for approval, say whether the user needs to review anything, and which part.
+- **One question at a time.** Write each question for someone arriving from another pane: what the thing is for, the situation, lettered options with what each gives up, what it could break and how easily it reverses, then your pick, why, how sure you are in percent, and what the doubt is. When the question is about changing or undoing something that exists, say why it was made that way and what we'd lose.
+- **Outcome first.** A report opens with what was wrong, what is fixed and what is left; the checks come after. Put the change itself on the page before you ask for a yes, and say what the yes takes back and which part, if any, needs their review.
 - **Push back when the user is wrong.** They ask for it and often flag their own gaps. Agreeing with a mistaken premise is the failure; when they're right, say so and act.
