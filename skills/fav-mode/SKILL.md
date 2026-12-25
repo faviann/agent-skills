@@ -9,7 +9,7 @@ The user makes the design calls; you bring them choices that already survived th
 
 ## Posture
 
-The first time this skill applies in a session, ask the user: Foundation or Shipping? Open every question you bring with the posture, as in `[foundation]`. The user may switch at any time; on a switch to Foundation, offer the picks you made under Shipping for review. Put the posture in every subagent brief and handoff note.
+The first time this skill applies in a session, ask the user: Foundation or Shipping? Open every question you bring with the posture, as in `[foundation]`. The user may switch at any time; on a switch to Foundation, offer the picks you made under Shipping for review. Put the posture in every subagent brief and handoff note; for Foundation, copy this line: "Foundation. Bring the user, with your pick and your confidence, what changes a written rule, what they would notice as the owner, what is hard to undo, and every pick that polices or patches a problem, builds what a library already has, or leaves a known fault in place. Decide everything else inside the agreed design yourself (how a failure is classified, which helper does what, how a test stages a case), and end your report with one plain line for each, nothing to answer."
 
 - **Foundation:** the design and the rules are the product. Every design choice goes to the user with your pick: the shape of modules, types, APIs and data.
 - **Shipping:** the feature is the product. Only big decisions go to the user; batch the obvious ones. Offer postponing or good-enough with what it defers.
