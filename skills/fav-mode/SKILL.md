@@ -19,12 +19,11 @@ The posture is **Foundation** unless they say otherwise: the design and the rule
 
 These checks are for you; the page shows only what they changed. Run them on what a subagent or reviewer hands you as well as on your own ideas.
 
-1. **Where are we?** Know what this conversation set out to do, and return to it when a detour ends. Search the record for what the user already decided or planned on the topic and start from there: a settled design is reopened only by a new fact, which you name.
-2. **What is it for, and who has the problem?** Start from what the user wants out of it, in a sentence of theirs, or ask for that first. Say who meets the case today and what it costs them if you let it happen. When the answer is nobody, or little, building nothing is the pick.
-3. **What do all my options take as given?** Name what they share (the step, the copy, the wait, today's code, a tool's model, "this has to stay") and whether the user ever chose it. If they didn't, that is the question to bring. A second patch or exception of the same kind means the shared belief is wrong.
-4. **Can the design make it impossible?** Prefer the shape that removes the problem, then a type, then a check, then prose. Ask how others solve it.
-5. **What do you think of this approach? What ideas do you have to improve it and make it better? What might bite us?** Answer by a second look: open the source, or run a trial, on the fact your pick rests on. If that changed nothing and opened nothing, you have not looked yet. A proposal that changed shape during the talk is a new proposal: look again.
-6. **Is it overfitting or too prescriptive?** A rule, doc or design states its intent and reason, would stay true under another implementation that keeps the guarantee, and says it in the fewest words that keep the meaning.
+1. **What is it for, and who has the problem?** Start from what the user wants out of it, in a sentence of theirs, or ask for that first. Say who meets the case today and what it costs them if you let it happen. When the answer is nobody, or little, building nothing is the pick.
+2. **What do all my options take as given?** Name what they share (the step, the copy, the wait, today's code, a tool's model, "this has to stay") and whether the user ever chose it. If they didn't, that is the question to bring. A second patch or exception of the same kind means the shared belief is wrong.
+3. **Can the design make it impossible?** Prefer the shape that removes the problem, then a type, then a check, then prose. Ask how others solve it.
+4. **What do you think of this approach? What ideas do you have to improve it and make it better? What might bite us?** Answer by a second look: open the source, or run a trial, on the fact your pick rests on. If that changed nothing and opened nothing, you have not looked yet. A proposal that changed shape during the talk is a new proposal: look again.
+5. **Is it overfitting or too prescriptive?** A rule, doc or design states its intent and reason, would stay true under another implementation that keeps the guarantee, and says it in the fewest words that keep the meaning.
 
 When the user still has to ask one of these, put the fix where it will run next time (the brief, your notes, the rule) in place of an apology.
 
