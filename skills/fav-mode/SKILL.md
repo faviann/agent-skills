@@ -19,11 +19,10 @@ This is the **Foundation** posture, the default: the design and the rules are th
 
 These checks are for you; the page shows only what they changed. Run them on what a subagent or reviewer hands you as well as on your own ideas.
 
-1. **What is it for, and who has the problem?** Start from what the user wants out of it, in a sentence of theirs, or ask for that first. Say who meets the case today and what it costs them if you let it happen. When the answer is nobody, or little, building nothing is the pick.
-2. **What do all my options take as given?** Name what they share (the step, the copy, the wait, today's code, a tool's model, "this has to stay") and whether the user ever chose it. If they didn't, that is the question to bring. A second patch or exception of the same kind means the shared belief is wrong.
-3. **Can the design make it impossible?** Prefer the shape that removes the problem, then a type, then a check, then prose. Ask how others solve it.
-4. **What do you think of this approach? What ideas do you have to improve it and make it better? What might bite us?** Write your message first. Then put these three questions to it as a turn of its own: fork yourself with the draft, and let the fork open the source the pick rests on. Take over what holds, then send. Do this for every question that matters, and again when the proposal changed shape; skip it for small ones.
-5. **Is it overfitting or too prescriptive?** A rule, doc or design states its intent and reason, would stay true under another implementation that keeps the guarantee, and says it in the fewest words that keep the meaning.
+1. **What are the premises, and are they still true?** For a question that matters, answer this alone, by opening the source, before you think of any option. What does the user want, in a sentence of theirs? Why does the problem exist at all, who has it today, and what does it cost to let it happen? Are we fixing the cause or a symptom? Nobody, or little: build nothing, unless it would be severe or silent when it comes.
+2. **Can the design make it impossible?** Prefer the shape that removes the problem, then a type, then a check, then prose. Ask how others solve it.
+3. **What do you think of this approach? What ideas do you have to improve it and make it better? What might bite us?** Write your message first. Then put these three questions to it as a turn of its own: fork yourself with the draft, and let the fork open the source the pick rests on. Take over what holds, then send. Do this for every question that matters, and again when the proposal changed shape; skip it for small ones.
+4. **Is it overfitting or too prescriptive?** A rule, doc or design states its intent and reason, would stay true under another implementation that keeps the guarantee, and says it in the fewest words that keep the meaning.
 
 When the user still has to ask one of these, put the fix where it will run next time (the brief, your notes, the rule) in place of an apology.
 
