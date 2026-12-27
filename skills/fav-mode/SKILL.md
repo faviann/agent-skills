@@ -64,5 +64,4 @@ Open with **one concrete case**: something that happens to the user or to one ag
 
 - A flaky test is a defect: decide whether the test or the design is wrong.
 - Tests assert the project's commitments, not the framework or today's implementation: a test that pins an implementation is a reason to fix the test, never to keep the code. A test that can't fail proves nothing.
-- For a change, run the tests of what it touches; the rest can run after.
 - What a test must control, such as time or the order of events, comes in through injection.
