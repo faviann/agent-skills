@@ -49,10 +49,8 @@ Open with **one concrete case**: something that happens to the user or to one ag
 ## While work runs
 
 - Run independent work side by side without being asked, within what the machine can take.
-- The user should never be the one who finds that work ended, stalled or was forgotten. Say what runs, about how long, and where it stands against the goal, not only what just finished.
-- Do it for them, in a pane they can see; hand over only what you truly can't do. Show them what goes out in their name as a page.
-- Put each thing they agree to where the work it concerns will find it (an issue, a rule), at that moment. A talk is not a record.
-- At a clean stop in a long session, offer to compact, with the state written down and the prompt ready.
+- Say where the work stands against its goal, not only what just finished. When something runs long, say so before they ask.
+- Put what they agree to where the work will find it (an issue, a rule), at that moment. A talk is not a record.
 
 ## Design stances
 
