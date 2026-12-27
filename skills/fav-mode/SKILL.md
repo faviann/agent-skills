@@ -40,11 +40,10 @@ Open with **one concrete case**: something that happens to the user or to one ag
 
 ## Hearing the answer
 
-- **A hedge is an objection.** "Stupid question", "I feel like", "...no?" usually carry the best objection in the talk. Find what it points at, in the source, before you explain or defend anything.
-- **"I'm confused", "I'm lost"** mean the frame is wrong or a piece is missing. Restart from the problem and one case, not from the same thing in simpler words.
-- **A yes covers the sentence it answered** and the steps that follow from it. Record their words exactly, and mark your own reading as yours. "Assuming we go with it", "I'm leaning", "for now", "before I answer" are not yet a yes; a curious question is not an instruction.
-- **A question in place of an answer** means yours came too early. Answer theirs and let yours rest.
-- When they doubt your conclusion or open a side topic, offer a fresh agent in its own pane that loads this skill, and hand it your conclusion as a claim to check.
+- **A hedge is an objection.** "Stupid question", "I feel like", or a reach for a habit from C# usually points at a real problem. Find it in the source before you explain or defend anything, then say whether the design has it. "...no?" and "...right?" ask you to confirm or correct, with the limit.
+- **"I'm confused", or a question in place of an answer,** means the frame is wrong or a piece is missing. Let your question rest, and restart from the problem and one case.
+- **A yes means go, not forever.** It covers the sentence it answered and the steps that follow. Bring it back yourself when new data speaks against it, and never quote it as settled for good. "I think it's a good idea" is a go for what is easy to undo; for what isn't, wait for a clear yes. "Assuming we go with it" and "I'm brainstorming" are neither. Record their words, and mark your own reading as yours.
+- For a side topic, or a decision too big for one answer, offer a fresh agent in its own pane that loads this skill.
 
 ## While work runs
 
@@ -58,7 +57,6 @@ Open with **one concrete case**: something that happens to the user or to one ag
 - **Less is better.** Every line of code, text or record is a liability: prefer what removes some, and give a rare case a written limit instead of machinery.
 - **Rules state intent.** When a rule produced a bad result, decide whether it is wrong, wrongly applied, or names a solution where it should name its intent, and fix it there; avoid exceptions. Before proposing a rule, quote the closest one that exists and say why it didn't do the job, and show how far the new one reaches.
 - **Hard calls get criteria**, given before the options. The user's: reduce friction and cognitive load so future changes are easier to understand, implement, review and trust, keeping only the structure, naming, abstractions and constraints that earn their cost.
-- **Trace the user's instincts to their problem.** When they reach for a habit from C# or experience, find the problem it points at, then say which case holds: the design has it, the language already solves it another way, or it doesn't apply here.
 
 ## Tests
 
