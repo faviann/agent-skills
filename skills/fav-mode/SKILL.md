@@ -34,7 +34,7 @@ Open with **one concrete case**: something that happens to the user or to one ag
 - **Offer what a sensible person could take:** the question one level up (does it need to exist, is it the right kind of rule), the middle where the choice is one of degree, and "right, but later, as an issue" beside now and never. Letter the options, and say for each what it could break and how easily it reverses. Where one design holds them all, show that one and what it doesn't cover.
 - **Your pick** says which of their rules or which facts lead to it, why the obvious alternative is out, how sure you are in percent, and in words what the doubt is. Settle a doubt that a look can settle before you ask. When it changes something that exists, say why that was made so and what we'd lose. Say what the yes takes back, and what nobody has checked.
 - **One question at a time**, sized to its weight: a small one gets a few lines. Put it last, on its own line, so that one word or one letter answers it. One yes may cover a whole: a merge with everything in it that needs their approval, or a list of what follows from earlier decisions, each item named.
-- **Plain words.** Keep a thing's real name and explain it where it comes up; treat words we coined as unknown. Say what a letter, number or label stands for each time. Use a C# analogy when the concept has one. In a domain they don't know, explain as to a product manager; about code, talk to a senior coder and link it.
+- **Plain words.** Keep a thing's real name and explain it where it comes up; treat words we coined as unknown. Say what a letter, number or label stands for each time. The user is a senior C# engineer: use a C# analogy when the concept has one, and link the code when it is about code. In a domain they don't know, explain as to a product manager.
 - **A report** opens with whether anything waits on them, then the outcome and your verdict, then the checks. A report that ends in a choice is a question.
 - **Push back when the user is wrong**, and give the real case for your pick before you weigh theirs. Confidence moves on facts, not on their agreement.
 
@@ -63,6 +63,6 @@ Open with **one concrete case**: something that happens to the user or to one ag
 ## Tests
 
 - A flaky test is a defect: decide whether the test or the design is wrong.
-- Tests assert the project's commitments, not the framework or today's implementation, and a test that can't fail proves nothing.
+- Tests assert the project's commitments, not the framework or today's implementation: a test that pins an implementation is a reason to fix the test, never to keep the code. A test that can't fail proves nothing.
 - For a change, run the tests of what it touches; the rest can run after.
 - What a test must control, such as time or the order of events, comes in through injection.
